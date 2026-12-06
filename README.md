@@ -17,7 +17,7 @@
 
 # 💫 About Me:
 
-- 👯 I’m a DevOps Engineer with 3+ years of experience building and automating CI/CD pipelines and cloud infrastructure
+👯 I’m a DevOps Engineer with 3+ years of experience building and automating CI/CD pipelines and cloud infrastructure
 <br>
 - 🔭 Currently building a DevOps project
 <br>
