@@ -17,29 +17,22 @@
 
 # 💫 About Me:
 
-👯 I’m a DevOps Engineer with 3+ years of experience building and automating CI/CD pipelines and cloud infrastructure
-<br>
+- 👯 I’m a DevOps Engineer with 3+ years of experience building and automating CI/CD pipelines and cloud infrastructure
+
 - 🔭 Currently building a DevOps project
-<br>
-<br>
+
 - 🛠️ Tech stack: **AWS** (EC2, S3, IAM, VPC, Lambda, EKS, CloudWatch, RDS, API Gateway, WAF, Route53, EBS, Auto Scaling, Load Balancer, ECR) · **Terraform** · **Jenkins** · **GitLab CI/CD** · **Docker** · **Kubernetes** · **Helm** · **SonarQube** · **Maven** · **GitHub Actions**
-<br>
-<br>
+
 - 🏅 AWS Certified Cloud Practitioner
-<br>
-<br>
+
 - 💬 Ask me about Cloud, IaC, CI/CD, Kubernetes and Application Deployment
-<br>
-<br>
+
 - 🔐 Passionate about DevSecOps: security scans, vulnerability patching and access control in pipelines
-<br>
-<br>
+
 - 📫 How to reach me: **ashishranjanmahato@gmail.com**
-<br>
-<br>
+
 - 🐧 A Linux enthusiast (Ubuntu user) !!
-<br>
-<br>
+
 - ⚡ Fun fact: I automate things so I can spend less time doing them manually (and more time fixing the automation 😄)
 
 ---
