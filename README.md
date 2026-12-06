@@ -19,7 +19,7 @@
 
 - 👯 I’m a DevOps Engineer with 3+ years of experience building and automating CI/CD pipelines and cloud infrastructure
 
-- 🔭 Currently building a DevOps project
+- 🔭 Currently exploring ways to make CI/CD pipelines faster, more secure and easier to maintain
 
 - 🛠️ Tech stack: **AWS** (EC2, S3, IAM, VPC, Lambda, EKS, CloudWatch, RDS, API Gateway, WAF, Route53, EBS, Auto Scaling, Load Balancer, ECR) · **Terraform** · **Jenkins** · **GitLab CI/CD** · **Docker** · **Kubernetes** · **Helm** · **SonarQube** · **Maven** · **GitHub Actions**
 
