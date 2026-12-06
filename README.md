@@ -1,7 +1,7 @@
 <table width="100%">
 
 <tr>
-<td width="60%">
+<td width="90%">
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Poppins&weight=800&size=80&pause=1000&width=1000&height=230&lines=Hey!+My+Name+is+Ashish;I+am+a+DevOps+Engineer)](https://ashishmahato.in)
 
